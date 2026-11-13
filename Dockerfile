@@ -13,6 +13,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     openssh-client \
     sudo \
     # Utilities used by workflows
+    bind9-dnsutils \
     jq \
     tar \
     gzip \
