@@ -18,6 +18,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     tar \
     gzip \
     xz-utils \
+    zstd \
     unzip \
     zip \
     # Build toolchain (Rust, C/C++ projects)
